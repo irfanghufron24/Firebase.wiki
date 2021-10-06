@@ -259,15 +259,12 @@ mobile._
 . *Technical Design*
 [arabic]
 .. *_Class Diagram_*
-
-____
-https://github.com/irfanghufron24/Firebase/blob/master/image/ClassDiagram.png
-____
+image::https://github.com/irfanghufron24/Firebase/blob/master/image/ClassDiagram.png[AD]
 
 [arabic, start=2]
 . *_Activity Diagram_*
 
-image:media/image2.png[image,width=624,height=178]
+
 
 [arabic, start=5]
 . {blank}
