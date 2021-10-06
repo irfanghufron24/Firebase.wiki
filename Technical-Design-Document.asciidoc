@@ -1,7 +1,3 @@
-*Technical Design Document*
-
-image:media/image1.png[Shape,width=612]**[Incremental Game]**
-
 *Content version history*
 
 [cols=",,,",]
@@ -11,70 +7,6 @@ image:media/image1.png[Shape,width=612]**[Incremental Game]**
 |*05-10-2021* |0.1 |Irfan |Penambahan save local dan cloud
 |*06-10-2021* |1.1 |Irfan |Fix format document
 |===
-
-*Table of Content*
-
-about:blank[[.underline]#Template Version history1#]
-
-about:blank[[.underline]#Content version history2#]
-
-about:blank[[.underline]#Table of Content3#]
-
-about:blank[[.underline]#1Introduction4#]
-
-about:blank[[.underline]#2Technical Overview4#]
-
-____
-about:blank[[.underline]#2.1Target System Requirements4#]
-
-about:blank[[.underline]#2.2Tools Used4#]
-
-about:blank[[.underline]#2.3Engines & Middleware5#]
-
-about:blank[[.underline]#2.4File Format5#]
-
-about:blank[[.underline]#2.5Technical Code5#]
-____
-
-about:blank[[.underline]#3Technical Feature5#]
-
-____
-about:blank[[.underline]#3.1Feature A5#]
-
-about:blank[[.underline]#3.2Feature B6#]
-____
-
-about:blank[[.underline]#4Technical Design6#]
-
-____
-about:blank[[.underline]#4.1System Architecture6#]
-
-about:blank[[.underline]#4.2Class Diagram7#]
-
-about:blank[[.underline]#4.3Database Diagram8#]
-____
-
-about:blank[[.underline]#5Administrative Data8#]
-
-____
-about:blank[[.underline]#5.1Server8#]
-
-about:blank[[.underline]#5.2Database8#]
-
-about:blank[[.underline]#5.3Other8#]
-____
-
-about:blank[[.underline]#6Reusable Codes8#]
-
-____
-about:blank[[.underline]#6.1FB Module8#]
-
-about:blank[[.underline]#6.2Blablabla Module9#]
-____
-
-about:blank[[.underline]#7Other Notes9#]
-
-￼
 
 [arabic]
 . *Introduction*
@@ -329,13 +261,13 @@ mobile._
 .. *_Class Diagram_*
 
 ____
-image:media/image2.png[image,width=624,height=483]
+image:media/image1.png[image,width=624,height=483]
 ____
 
 [arabic, start=2]
 . *_Activity Diagram_*
 
-image:media/image3.png[image,width=624,height=178]
+image:media/image2.png[image,width=624,height=178]
 
 [arabic, start=5]
 . {blank}
