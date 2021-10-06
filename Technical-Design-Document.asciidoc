@@ -261,7 +261,7 @@ mobile._
 .. *_Class Diagram_*
 
 ____
-image:media/image1.png[image,width=624,height=483]
+image::https://github.com/irfanghufron24/Firebase/blob/master/image/ClassDiagram.png[Image]
 ____
 
 [arabic, start=2]
